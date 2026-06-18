@@ -1,5 +1,4 @@
-<!DOCTYPE html>
-<!-- Previous HTML head and style sections remain the same -->
+<html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
