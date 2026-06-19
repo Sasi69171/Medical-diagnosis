@@ -23,6 +23,10 @@ Project Overview
 The Medical Diagnosis Web App is designed to assist users by providing health-related information based on symptoms entered by the user. 
 The application offers disease details, prevention methods, diet suggestions, and medication information in an easy-to-understand format.
 
+Screenshots
+
+Project screenshots are available in this repository.
+
 
 
 
